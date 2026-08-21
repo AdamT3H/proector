@@ -1,0 +1,83 @@
+.yourAdventure {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 90px 0px 90px 0px;
+    flex-direction: column;
+    background-color: var(--color-bg-soft);
+}
+
+.yourAdventureIntro {
+    font-family: var(--font-display);
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: 2px;
+    color: var(--color-white);
+    text-align: center;
+    max-width: 650px;
+    margin-bottom: 40px;
+}
+
+.introLine {
+    line-height: 1.3;
+}
+
+.stepsList {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.stepItem {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 24px;
+    background-color: var(--color-bg);
+    padding: 20px 40px;
+    border-radius: 10px;
+
+    width: 400px;
+}
+
+.stepNumber {
+    flex-shrink: 0;
+    width: 60px;
+
+    font-family: var(--font-display);
+    font-size: 32px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    background: linear-gradient(135deg, var(--color-orange) 0%, var(--color-orange-2) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.stepContent {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.stepTitle {
+    font-family: var(--font-body);
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: #fff;
+}
+
+.stepText {
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--color-gray);
+}
+
+.stepArrow {
+    font-size: 22px;
+    margin: 12px 0;
+}

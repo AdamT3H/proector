@@ -1,0 +1,227 @@
+.price {
+    background-color: var(--color-bg-soft);
+    padding: 90px 0px 90px 0px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+}
+
+.priceContent{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.priceGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.priceCard {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+
+    background-color: var(--color-bg);
+    border-radius: 10px;
+    padding: 30px 30px;
+}
+
+.priceName {
+    font-family: var(--font-display);
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: var(--color-white);
+    width: 100%;
+    text-align: center;
+    min-height: 60px;
+
+    margin-bottom: 12px;
+}
+
+.pricePrice {
+    font-family: var(--font-display);
+    font-size: 28px;
+    font-weight: 400;
+    background: linear-gradient(135deg, var(--color-orange) 0%, var(--color-orange-2) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    text-align: end;
+
+    margin-bottom: 24px;
+}
+
+.priceIncludes {
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-gray);
+
+    margin-bottom: 12px;
+}
+
+.priceList {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    list-style: none;
+    padding: 0;
+    margin: 0 0 100px;
+
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--color-gray);
+}
+
+.priceList2 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    list-style: none;
+    padding: 0;
+    margin: 0 0 100px;
+
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--color-gray);
+}
+
+.priceButton {
+    position: absolute;
+    display: inline-block;
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--color-white);
+    text-align: center;
+
+    background: linear-gradient(135deg, var(--color-orange) 0%, var(--color-orange-2) 50%, var(--color-orange) 100%);
+    background-size: 200% 200%;
+    background-position: 0% 50%;
+
+    border: none;
+    border-radius: 8px;
+    padding: 16px 24px;
+    margin-top: auto; /* притискає кнопку до низу картки незалежно від довжини списку */
+
+    cursor: pointer;
+    transition: background-position 0.5s ease, transform 0.2s ease;
+
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    min-width: 200px;
+}
+
+.priceButton:hover {
+    background-position: 100% 50%;
+    transform: translateX(-50%) translateY(-2px) scale(1.02);
+    box-shadow:
+        0 8px 25px rgba(255, 90, 0, 0.55),
+        0 2px 6px rgba(0, 0, 0, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.priceLine {
+    position: absolute;
+    top: 10%;
+    left: 0%;
+    transform: translateX(-50%);
+
+    width: 200px;
+    height: 400px;
+
+    pointer-events: none;
+    z-index: 0;
+    overflow: visible;
+}
+
+.priceList li:nth-child(1) {
+    margin-left: 55px;
+}
+
+.priceList li:nth-child(2) {
+    margin-left: 65px;
+}
+
+.priceList li:nth-child(3) {
+    margin-left: 70px;
+}
+
+.priceList li:nth-child(4) {
+    margin-left: 65px;
+}
+
+.priceList li:nth-child(5) {
+    margin-left: 55px;
+}
+
+.priceLine2 {
+    position: absolute;
+    top: 10%;
+    left: 0%;
+    transform: translateX(-50%);
+
+    width: 200px;
+    height: 400px;
+
+    pointer-events: none;
+    z-index: 0;
+    overflow: visible;
+}
+
+.priceList2 li:nth-child(1) {
+    margin-left: 55px;
+}
+
+.priceList2 li:nth-child(2) {
+    margin-left: 65px;
+}
+
+.priceList2 li:nth-child(3) {
+    margin-left: 70px;
+}
+
+.priceList2 li:nth-child(4) {
+    margin-left: 65px;
+}
+
+.priceList2 li:nth-child(5) {
+    margin-left: 55px;
+}
+
+.earlyBird {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+
+    margin-top: 40px;
+    text-align: center;
+
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 300;
+    letter-spacing: 0.3px;
+    color: var(--color-gray-sec);
+}

@@ -1,0 +1,51 @@
+.footer {
+    padding: 50px 0 40px;
+
+    font-family: var(--font-body);
+    color: var(--color-gray);
+    background-color: var(--color-bg-soft);
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Ліва частина */
+.left {
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    gap: 10px;
+
+    font-size: 16px;
+    letter-spacing: 0.5px;
+}
+
+/* Права частина */
+.right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    gap: 10px;
+
+    font-size: 16px;
+    letter-spacing: 0.3px;
+
+    text-align: right;
+}
+
+.left a,
+.right a {
+    color: inherit;
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.left a:hover,
+.right a:hover {
+    color: white;
+}

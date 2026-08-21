@@ -1,16 +1,21 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Space_Grotesk, Inter, Science_Gothic } from 'next/font/google'
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
+const spaceGrotesk = Space_Grotesk({ 
+  subsets: ['latin'], 
+  variable: '--font-heading' 
+})
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+const scienceGothic = Science_Gothic({ 
+  subsets: ['latin', 'cyrillic'], 
+  variable: '--font-display' 
+})
+
+const inter = Inter({ 
+  subsets: ['latin', 'cyrillic'], 
+  variable: '--font-body' 
+})
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -19,11 +24,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html lang="uk" className={`${spaceGrotesk.variable} ${scienceGothic.variable} ${inter.variable}`}>
+      <body>{children}</body>
     </html>
   );
 }

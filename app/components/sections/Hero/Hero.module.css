@@ -1,0 +1,522 @@
+.hero {
+    position: relative;
+    min-height: 100vh;
+    background: var(--color-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow:visible;
+}
+
+.CenterBgRing {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: clamp(280px, 40vw, 500px);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 2px solid #fffbbd;
+
+    background: radial-gradient(
+        circle at 50% 50%,
+        rgba(255, 88, 32, 0.35) 0%,
+        rgba(255, 88, 32, 0.55) 25%,
+        rgba(240, 106, 16, 0.95) 55%,
+        #FF8A1F 78%,
+        #f9aa50 92%,
+        #FFE0B0 100%
+    );
+  
+    box-shadow:
+        /* дуже яскраве ядро бордера */
+        0 0 3px 1px rgba(255, 255, 220, 1),
+        0 0 8px 2px rgba(255, 245, 150, 1),
+        0 0 16px 3px rgba(255, 210, 70, 0.9),
+
+        /* зовнішнє світіння */
+        0 0 6px 1px rgba(255, 220, 180, 0.95),
+        0 0 20px 6px rgba(255, 150, 60, 0.6),
+        0 0 45px 15px rgba(255, 110, 20, 0.5),
+        0 0 90px 30px rgba(255, 90, 0, 0.35),
+        0 0 170px 55px rgba(255, 80, 0, 0.22),
+        0 0 280px 90px rgba(255, 70, 0, 0.05),
+  
+        /* внутрішнє світіння тільки біля обводу, слабше й вужче */
+        inset 0 0 6px 2px rgba(246, 246, 100, 0.938),
+        inset 0 0 10px 3px rgba(255, 222, 58, 0.763),
+        inset 0 0 30px 7px rgba(255, 240, 30, 0.8),
+        inset 0 0 45px 15px rgba(255, 100, 0, 0.3);
+  
+    z-index: 0;
+  }
+
+.CenterBgRing::after {
+    content: "";
+    position: absolute;
+    inset: -80px;
+
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle,
+        rgba(255, 102, 0, 0.459) 0%,
+        rgba(255, 70, 0, 0.6) 20%,
+        rgba(255, 50, 0, 0.2) 70%,
+        transparent 75%
+    );
+
+    filter: blur(30px);
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+
+.main_text{
+    font-family: var(--font-display);
+    font-size: 90px;
+    font-weight: 350;
+    letter-spacing: 32px;
+
+    margin-right: -32px;
+
+    text-shadow: 0px 0px 25px rgba(0, 0, 0, 0.3);
+}
+
+.sec_text{
+    font-family: var(--font-body);
+    font-size: 18px;
+    font-weight: 370;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--color-gray);
+
+    text-shadow: 0px 0px 25px rgba(0, 0, 0, 0.3);
+
+    max-width: 330px;
+}
+
+.content_people{
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 1100px;
+    height: 500px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+    z-index: 2;
+    pointer-events: none;
+}
+
+.content_people {
+    position: absolute;
+    bottom: 220;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 1100px;
+    height: 500px;
+
+    z-index: 2;
+    pointer-events: none;
+}
+
+.person1,
+.person2,
+.person3,
+.person4,
+.person5 {
+    position: absolute;
+    bottom: 0;
+    height: auto;
+
+}
+
+.person1 img,
+.person2 img,
+.person3 img,
+.person4 img,
+.person5 img {
+    display: block;
+    width: 100%;
+    height: auto;
+
+    filter: brightness(0.93) saturate(1.05);
+
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        black 8%,
+        black 75%,
+        transparent 96%
+    );
+    mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        black 8%,
+        black 75%,
+        transparent 96%
+    );
+}
+
+.personImgWrap {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+
+    filter:
+        drop-shadow(0 8px 12px rgba(0, 0, 0, 0.6))
+        drop-shadow(0 15px 25px rgba(0, 0, 0, 0.7));
+}
+
+.personImg {
+    object-fit: cover;
+    object-position: top;
+}
+
+.person1 {
+    width: 280px;
+    left: 160;
+    bottom: -10px;
+}
+
+.person2 {
+    width: 300px;
+    left: 280px;
+    bottom: 0;
+}
+
+.person3 {
+    width: 320px;
+    left: 50%;
+    bottom: 10px;
+    transform: translateX(-50%);
+    z-index: 3;
+}
+
+.person4 {
+    width: 300px;
+    right: 280px;
+    bottom: 0;
+}
+
+.person5 {
+    width: 280px;
+    right: 160;
+    bottom: -10px;
+    z-index: -1;
+}
+
+.personInfo {
+    position: absolute;
+    bottom: 0px;
+    left: 51%;
+    transform: translateX(-50%);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+
+    white-space: nowrap;
+    text-align: center;
+
+    pointer-events: none;
+}
+
+.personName {
+    font-family: var(--font-display);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: #fff;
+    text-transform: uppercase;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+.personSurname {
+    font-family: var(--font-display);
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: var(--color-gray);
+    text-transform: uppercase;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+.personText {
+    position: absolute;
+    bottom: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--color-gray);
+    text-align: center;
+
+    text-shadow: 0px 0px 25px rgba(0, 0, 0, 0.6);
+
+    max-width: 400px;
+}
+
+.content_CTA{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    z-index: 2;
+
+    gap: 3px;
+}
+
+.CTA {
+    display: inline-block;
+    font-family: var(--font-body);
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--color-white);
+    text-align: center;
+    text-decoration: none;
+
+    padding: 20px 40px;
+    border-radius: 8px;
+    border: 2px solid rgba(255, 255, 255, 0.25);
+
+    background: linear-gradient(
+        135deg,
+        var(--color-orange) 0%,
+        var(--color-orange-2) 50%,
+        var(--color-orange) 100%
+    );
+
+    background-size: 200% 200%;
+    background-position: 0% 50%;
+
+    box-shadow:
+        0 4px 15px rgba(255, 90, 0, 0.4),
+        0 1px 3px rgba(0, 0, 0, 0.3),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+
+    cursor: pointer;
+    pointer-events: auto;
+
+    transition:
+        background-position 0.5s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.CTA:hover {
+    background-position: 100% 50%;
+    transform: translateY(-2px) scale(1.02);
+    box-shadow:
+        0 8px 25px rgba(255, 90, 0, 0.55),
+        0 2px 6px rgba(0, 0, 0, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.CTA:active {
+    transform: translateY(0) scale(0.98);
+    box-shadow:
+        0 2px 8px rgba(255, 90, 0, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.earlyBird{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 300;
+    letter-spacing: 1.5px;
+    color: var(--color-gray);
+}
+
+.proectorInfo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: absolute;
+    align-items: center;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+
+    padding: 40px 60px;
+
+    z-index: 2;
+}
+
+.proectorDate {
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--color-gray);
+}
+
+.proectorLocation {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--color-gray);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.hero {
+    animation: heroFadeIn 0.8s ease-out both;
+}
+
+/* Коло */
+.CenterBgRing {
+    animation: ringReveal 1s cubic-bezier(0.16, 1, 0.3, 1) both;
+    will-change: transform, opacity;
+}
+
+/* Контент */
+.content {
+    animation: contentReveal 0.6s ease-out 0.8s both;
+}
+
+/* Верхній текст */
+.sec_text {
+    animation: textReveal 0.75 ease-out 1s both;
+}
+
+/* Головний текст */
+.main_text {
+    animation: mainReveal 0.4s ease-out 1.25s both;
+}
+
+
+/* =========================
+   ANIMATIONS
+   ========================= */
+
+@keyframes heroFadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes ringReveal {
+    from {
+        transform: translate(-50%, -50%) scale(0.05);
+        opacity: 0;
+    }
+
+    to {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes contentReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-180px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(-210px);
+    }
+}
+
+@keyframes textReveal {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes mainReveal {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+        letter-spacing: 45px;
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        letter-spacing: 32px;
+    }
+}
+
+
+/* Для людей, які вимкнули анімації */
+@media (prefers-reduced-motion: reduce) {
+    .hero,
+    .CenterBgRing,
+    .content,
+    .sec_text,
+    .main_text {
+        animation: none;
+    }
+}
