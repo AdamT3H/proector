@@ -27,7 +27,7 @@
     gap: 30px;
 
     max-width: 1000px;
-    width: 100%;
+
 
     grid-auto-rows: 1fr;
 
@@ -69,7 +69,7 @@
     font-family: var(--font-display);
     font-size: 18px;
     font-weight: 500;
-    color: #fff;
+    color: var(--color-white);
 
     padding: 20px 20px 4px;
 }
@@ -158,4 +158,97 @@
     font-family: var(--font-body);
     font-size: 14px;
     color: var(--color-gray);
+}
+
+@media (max-width: 1100px) {
+    .speakers {
+        padding: 80px 0px 80px 0px;
+    }
+
+    .speakersTitle {
+        margin-bottom: 60px;
+        font-size: 30px;
+    }
+
+    .speakersGrid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .speakerCard:nth-child(4):last-child {
+        grid-column: auto;
+        max-width: none;
+    }
+
+    .speakerCard {
+        border-radius: 10px;
+    }
+
+    .speakerPhotoWrap {
+        height: 250px;
+    }
+
+    .speakerName {
+        font-size: 17px;
+    
+        padding: 16px 20px 4px;
+    }
+
+    .speakerRole {
+        font-size: 13px;
+    }
+
+    .speakerResult {
+        font-size: 12px;
+    }
+
+    .secretGrid {
+        gap: 10px;
+    }
+
+    .secretCard {
+        border-radius: 10px;
+    }
+}
+
+@media (max-width: 767px) {
+    .speakersTitle {
+        margin-bottom: 50px;
+        font-size: 26px;
+    }
+
+    .speakersGrid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .speakerCard {
+        width: 190px;
+    }
+
+    .speakerPhotoWrap {
+        height: 200px;
+    }
+
+    .speakerName {
+        padding: 15px 15px 4px;
+    }
+    
+    .speakerRole {
+        padding: 0 15px 4px;
+    }
+    
+    .speakerResult {
+        padding: 0 15px 15px;
+    }
+}
+
+@media (max-width: 500px) {
+    .speakerCard {
+        width: 180px;
+    }
+
+    .speakerPhotoWrap {
+        height: 190px;
+    }
 }

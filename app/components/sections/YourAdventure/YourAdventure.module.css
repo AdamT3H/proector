@@ -77,7 +77,64 @@
     color: var(--color-gray);
 }
 
-.stepArrow {
-    font-size: 22px;
-    margin: 12px 0;
+@media (max-width: 1100px) {
+    .yourAdventure {
+        padding: 70px 0px 70px 0px;
+    }
+
+    .yourAdventureIntro {
+        font-size: 30px;
+        margin-bottom: 40px;
+    }
+
+    .stepsList {
+        gap: 28px;
+    }
+
+    .stepItem {
+        gap: 15px;
+        padding: 15px 30px;
+        width: 400px;
+    }
+
+    .stepNumber {
+        font-size: 30px;
+    }
+
+    .stepTitle {
+        font-size: 17px;
+    }
+
+    .stepText {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 767px) {
+    .yourAdventureIntro {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .stepsList {
+        gap: 26px;
+    }
+
+    .stepItem {
+        gap: 15px;
+        padding: 15px 30px;
+        width: 350px;
+    }
+
+    .stepNumber {
+        font-size: 26px;
+    }
+
+    .stepTitle {
+        font-size: 16px;
+    }
+
+    .stepText {
+        font-size: 13px;
+    }
 }

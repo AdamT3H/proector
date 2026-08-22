@@ -12,7 +12,6 @@
     align-items: center;
 }
 
-/* Ліва частина */
 .left {
     display: flex;
     flex-direction: column; 
@@ -23,7 +22,6 @@
     letter-spacing: 0.5px;
 }
 
-/* Права частина */
 .right {
     display: flex;
     flex-direction: column;
@@ -48,4 +46,22 @@
 .left a:hover,
 .right a:hover {
     color: white;
+}
+
+@media (max-width: 767px) {
+    .footer {
+        padding: 50px 0 40px;
+    
+        font-family: var(--font-body);
+        color: var(--color-gray);
+        background-color: var(--color-bg-soft);
+    }
+
+    .left {
+        font-size: 12px;
+    }
+
+    .right {
+        font-size: 12px;
+    }
 }

@@ -80,6 +80,7 @@
     align-items: center;
     text-align: center;
     gap: 20px;
+    transform: translateY(-100px);
 }
 
 .main_text{
@@ -158,120 +159,93 @@
     text-shadow: 0px 0px 20px rgba(0, 0, 0, 0.5);
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-.hero {
-    animation: heroFadeIn 0.8s ease-out both;
-}
-
-/* Коло */
-.CenterBgRing {
-    animation: ringReveal 1s cubic-bezier(0.16, 1, 0.3, 1) both;
-    will-change: transform, opacity;
-}
-
-/* Контент */
-.content {
-    animation: contentReveal 0.6s ease-out 0.8s both;
-}
-
-/* Верхній текст */
-.sec_text {
-    animation: textReveal 0.75 ease-out 1s both;
-}
-
-/* Головний текст */
-.main_text {
-    animation: mainReveal 0.4s ease-out 1.25s both;
-}
-
-
-/* =========================
-   ANIMATIONS
-   ========================= */
-
-@keyframes heroFadeIn {
-    from {
-        opacity: 0;
+@media (max-width: 1100px) {
+    .finalCTA {
+        min-height: 60vh;
     }
 
-    to {
-        opacity: 1;
+    .main_text{
+        font-size: 70px;
+        letter-spacing: 28px;
+        margin-right: -28px;
+    }
+
+    .content {
+        transform: translateY(-10px);
+    }
+
+    .sec_text{
+        font-size: 16px;
+    
+        max-width: 240px;
+    }
+
+    .proectorInfo{
+        padding: 30px 30px;
+    }
+
+    .proectorDate {
+        font-size: 14px;
+    }
+    
+    .proectorLocation {
+        font-size: 14px;
     }
 }
 
-@keyframes ringReveal {
-    from {
-        transform: translate(-50%, -50%) scale(0.05);
-        opacity: 0;
+@media (max-width: 767px) {
+    .finalCTA {
+        min-height: 50vh;
     }
 
-    to {
-        transform: translate(-50%, -50%) scale(1);
-        opacity: 1;
-    }
-}
-
-@keyframes contentReveal {
-    from {
-        opacity: 0;
-        transform: translateY(-180px);
+    .main_text{
+        font-size: 50px;
+        letter-spacing: 20px;
+        margin-right: -20px;
     }
 
-    to {
-        opacity: 1;
-        transform: translateY(-50px);
-    }
-}
-
-@keyframes textReveal {
-    from {
-        opacity: 0;
-        transform: translateY(15px);
+    .content {
+        transform: translateY(40px);
     }
 
-    to {
-        opacity: 1;
-        transform: translateY(0);
+    .sec_text{
+        font-size: 15px;
+    
+        max-width: 220px;
+    }
+
+    .proectorInfo{
+        padding: 20px 20px;
+    }
+
+    .proectorDate {
+        font-size: 14px;
+    }
+    
+    .proectorLocation {
+        font-size: 14px;
     }
 }
 
-@keyframes mainReveal {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-        letter-spacing: 45px;
+@media (max-width: 500px) {    
+    .main_text{
+        font-size: 40px;
+        letter-spacing: 18px;
+        margin-right: -20px;
     }
 
-    to {
-        opacity: 1;
-        transform: translateY(0);
-        letter-spacing: 32px;
+    .content {
+        transform: translateY(40px);
     }
-}
 
-
-/* Для людей, які вимкнули анімації */
-@media (prefers-reduced-motion: reduce) {
-    .hero,
-    .CenterBgRing,
-    .content,
-    .sec_text,
-    .main_text {
-        animation: none;
+    .sec_text{
+        font-size: 14px;
+    
+        max-width: 200px;
     }
+
+    .proectorInfo{
+        padding: 10px 20px;
+    }
+
 }

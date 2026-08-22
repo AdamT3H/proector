@@ -64,3 +64,68 @@
     align-self: center;
     pointer-events: none;
 }
+
+.topicCard:nth-child(odd):last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: 100%;
+    max-width: calc(50% - 40px);
+}
+
+@media (max-width: 1100px) {
+    .topics {
+        padding: 80px 0px 80px 0px;
+
+        gap: 50px;
+
+        flex-direction: column;
+    }
+
+    .topicsTitle {
+        margin-bottom: 20px;
+    
+        font-size: 30px;
+    }
+
+    .topicsGrid {
+        gap: 20px 40px;
+    
+        max-width: 600px;
+        width: 100%;
+    }
+
+    .topicCard {
+        text-align: center;
+        gap: 5px;
+
+        padding: 8px 16px 16px 16px;
+    }
+
+    .topicName {
+        font-size: 15px;
+    }
+    
+    .topicText {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 767px) {
+    .topicsTitle {
+        margin-bottom: 10px;
+    
+        font-size: 28px;
+    }
+
+    .topicsGrid {
+        gap: 20px 20px;
+    }
+
+    .topicName {
+        font-size: 14px;
+    }
+    
+    .topicText {
+        font-size: 12px;
+    }
+}

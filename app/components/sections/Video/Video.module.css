@@ -70,6 +70,13 @@
         border-radius: 14px;
     }
 
+    .videoWrap {
+        width: 94%;
+        max-width: 400px;
+        aspect-ratio: 11 / 16;
+        border-radius: 10px;
+    }
+
     .videoCaption {
         bottom: 24px;
         left: 20px;

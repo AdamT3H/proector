@@ -80,6 +80,8 @@
     align-items: center;
     text-align: center;
     gap: 20px;
+
+    animation: contentReveal 0.6s ease-out 0.8s both;
 }
 
 .main_text{
@@ -91,6 +93,8 @@
     margin-right: -32px;
 
     text-shadow: 0px 0px 25px rgba(0, 0, 0, 0.3);
+
+    animation: mainReveal 0.4s ease-out 1.25s both;
 }
 
 .sec_text{
@@ -107,30 +111,13 @@
 }
 
 .content_people{
-    position: absolute;
-    bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
+    position: relative;
 
-    width: 1100px;
-    height: 500px;
+    height: 130px;
 
     display: flex;
     justify-content: center;
     align-items: flex-end;
-
-    z-index: 2;
-    pointer-events: none;
-}
-
-.content_people {
-    position: absolute;
-    bottom: 220;
-    left: 50%;
-    transform: translateX(-50%);
-
-    width: 1100px;
-    height: 500px;
 
     z-index: 2;
     pointer-events: none;
@@ -144,7 +131,6 @@
     position: absolute;
     bottom: 0;
     height: auto;
-
 }
 
 .person1 img,
@@ -177,13 +163,18 @@
 .personImgWrap {
     position: relative;
     width: 100%;
-    height: 250px;
     overflow: hidden;
 
     filter:
         drop-shadow(0 8px 12px rgba(0, 0, 0, 0.6))
         drop-shadow(0 15px 25px rgba(0, 0, 0, 0.7));
 }
+
+.person1 .personImgWrap { aspect-ratio: 280 / 250; }
+.person2 .personImgWrap { aspect-ratio: 300 / 250; }
+.person3 .personImgWrap { aspect-ratio: 320 / 250; }
+.person4 .personImgWrap { aspect-ratio: 300 / 250; }
+.person5 .personImgWrap { aspect-ratio: 280 / 250; }
 
 .personImg {
     object-fit: cover;
@@ -192,13 +183,13 @@
 
 .person1 {
     width: 280px;
-    left: 160;
+    left: calc(50% - 380px);
     bottom: -10px;
 }
 
 .person2 {
     width: 300px;
-    left: 280px;
+    left: calc(50% - 270px);
     bottom: 0;
 }
 
@@ -212,13 +203,13 @@
 
 .person4 {
     width: 300px;
-    right: 280px;
+    right: calc(50% - 270px);
     bottom: 0;
 }
 
 .person5 {
     width: 280px;
-    right: 160;
+    right: calc(50% - 380px);
     bottom: -10px;
     z-index: -1;
 }
@@ -400,6 +391,210 @@
     color: var(--color-gray);
 }
 
+@media (max-width: 1100px) {
+    .content {
+        animation: contentRevealTablet 0.6s ease-out 0.8s both;
+    }
+    
+    .main_text{
+        font-size: 60px;
+        font-weight: 350;
+
+        letter-spacing: 8px;
+        margin-right: -8px;
+
+        animation: mainRevealMobile 0.4s ease-out 1.25s both;
+    }
+    
+    .sec_text{
+        font-size: 18px;
+        max-width: 340px;
+    }
+
+    .person1 {
+        width: 240px;
+        left: calc(50% - 310px);
+        bottom: -10px;
+    }
+    
+    .person2 {
+        width: 260px;
+        left: calc(50% - 220px);
+        bottom: 0;
+    }
+    
+    .person3 {
+        width: 280px;
+        left: 50%;
+        bottom: 10px;
+        transform: translateX(-50%);
+        z-index: 3;
+    }
+    
+    .person4 {
+        width: 260px;
+        right: calc(50% - 220px);
+        bottom: 0;
+    }
+    
+    .person5 {
+        width: 240px;
+        right: calc(50% - 310px);
+        bottom: -10px;
+        z-index: -1;
+    }
+
+    .personName {
+        font-size: 11px;
+    }
+    
+    .personSurname {
+        font-size: 9px;
+    }
+    
+    .content_CTA{
+        bottom: 260px;
+    }
+
+    .proectorInfo{
+        padding: 20px 30px;
+    }
+    
+    .proectorDate {
+        font-size: 16px;
+    }
+    
+    .proectorLocation {
+        font-size: 16px;
+    }
+
+    .content_CTA{
+        bottom: 20px;
+    }
+}
+
+@media (max-width: 767px) {
+    .hero {
+        min-height: 90vh;
+    }
+
+    .content {
+        animation: contentRevealMobile 0.6s ease-out 0.8s both;
+    }
+    
+    .main_text{
+        font-size: 40px;
+        font-weight: 350;
+
+        letter-spacing: 8px;
+        margin-right: -10px;
+
+        animation: mainRevealMobile 0.4s ease-out 1.25s both;
+    }
+    
+    .sec_text{
+        font-size: 14px;
+        max-width: 260px;
+    }
+
+    .person1 {
+        width: 210px;
+        left: calc(50% - 260px);
+        bottom: -10px;
+    }
+
+    .content_people{
+        height: 180px;
+    }
+    
+    .person2 {
+        width: 230px;
+        left: calc(50% - 190px);
+        bottom: 0;
+    }
+    
+    .person3 {
+        width: 250px;
+        left: 50%;
+        bottom: 10px;
+        transform: translateX(-50%);
+        z-index: 3;
+    }
+    
+    .person4 {
+        width: 230px;
+        right: calc(50% - 190px);
+        bottom: 0;
+    }
+    
+    .person5 {
+        width: 210px;
+        right: calc(50% - 260px);
+        bottom: -10px;
+        z-index: -1;
+    }
+    
+    .personName {
+        font-size: 10px;
+    }
+    
+    .personSurname {
+        font-size: 9px;
+    }
+
+    .personInfo {
+        bottom: 5px;
+    }
+
+    .personText {
+        position: absolute;
+        bottom: -60px;
+        min-width: 300px;
+    }
+
+    .content_CTA{
+        bottom: 0px;
+    }
+
+    .CTA {
+        font-size: 18px;
+        padding: 14px 18px;
+        white-space: nowrap;
+    }
+
+    .earlyBird{
+        font-size: 10px;
+    }
+
+    .proectorInfo{
+        padding: 10px 20px;
+    }
+    
+    .proectorDate {
+        font-size: 14px;
+    }
+    
+    .proectorLocation {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 400px) {    
+    .main_text{
+        font-size: 30px;
+        font-weight: 350;
+
+        letter-spacing: 8px;
+        margin-right: -10px;
+
+        animation: mainRevealMobile 0.4s ease-out 1.25s both;
+    }
+    
+    .sec_text{
+        font-size: 12px;
+        max-width: 220px;
+    }
+}
 
 
 
@@ -429,19 +624,9 @@
     will-change: transform, opacity;
 }
 
-/* Контент */
-.content {
-    animation: contentReveal 0.6s ease-out 0.8s both;
-}
-
 /* Верхній текст */
 .sec_text {
     animation: textReveal 0.75 ease-out 1s both;
-}
-
-/* Головний текст */
-.main_text {
-    animation: mainReveal 0.4s ease-out 1.25s both;
 }
 
 
@@ -479,7 +664,7 @@
 
     to {
         opacity: 1;
-        transform: translateY(-210px);
+        transform: translateY(-130px);
     }
 }
 
@@ -509,14 +694,41 @@
     }
 }
 
+@keyframes mainRevealMobile {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+        letter-spacing: 20px;
+    }
 
-/* Для людей, які вимкнули анімації */
-@media (prefers-reduced-motion: reduce) {
-    .hero,
-    .CenterBgRing,
-    .content,
-    .sec_text,
-    .main_text {
-        animation: none;
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        letter-spacing: 20px;
     }
 }
+
+@keyframes contentRevealMobile {
+    from {
+        opacity: 0;
+        transform: translateY(-180px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(-50px);
+    }
+}
+
+@keyframes contentRevealTablet {
+    from {
+        opacity: 0;
+        transform: translateY(-180px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(-110px);
+    }
+}
+

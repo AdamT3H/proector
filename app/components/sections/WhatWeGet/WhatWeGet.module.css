@@ -13,6 +13,7 @@
     grid-template-columns: 1fr 1fr;
     gap: 100px;
     align-items: center;
+    width: 100%;
 }
 
 .whatWeGetTitle {
@@ -23,7 +24,7 @@
     letter-spacing: 2px;
     color: var(--color-white);
 
-    min-width: 600px;
+    max-width: 600px;
 }
 
 .whatWeGetLine {
@@ -81,4 +82,110 @@
     color: #fff;
     font-size: 14px;
     font-weight: 700;
+}
+
+@media (max-width: 1100px) {
+    .whatWeGet {
+        padding: 80px 0px 80px 0px;
+    }
+
+    .whatWeGetGrid {
+        gap: 60px;
+    }
+
+    .whatWeGetTitle {
+        font-size: 30px;
+        max-width: 300px;
+    }
+
+    .whatWeGetLine {
+        left: 39%;
+    }
+
+    .whatWeGetList {
+        gap: 10px 10px;
+    }
+
+    .whatWeGetItem {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    
+        background-color: var(--color-bg-soft);
+        border-radius: 10px;
+        padding: 10px 10px;
+    
+        font-family: var(--font-body);
+        font-size: 14px;
+        font-weight: 320;
+        color: var(--color-gray);
+
+        width: 100%;
+        max-width: 240px;
+    }
+}
+
+
+@media (max-width: 767px) {
+    .whatWeGetGrid {
+        gap: 40px;
+        grid-template-columns: 1fr;
+    }
+
+    .whatWeGetTitle {
+        font-size: 28px;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        max-width: none;
+        width: 100%;
+        margin: 0 auto; 
+    }
+
+    .whatWeGetLine {
+        transform:  rotate(90deg);
+    }
+
+    .whatWeGetItem {
+        width: 100%;
+        max-width: 220px;
+
+        font-size: 12px;
+    }    
+
+    .whatWeGetLine {
+        display: block;
+        position: absolute;
+        top: 10%;
+        left: 50%;
+        transform: translate(-50%, -50%) rotate(90deg);
+    
+        width: 200px;
+        height: 500px;
+    
+        pointer-events: none;
+        z-index: 0;
+        overflow: visible;
+    }
+
+    .whatWeGetList {
+        justify-items: center;  
+    }
+}
+
+@media (max-width: 400px) {
+    .whatWeGetLine {
+        top: 20%;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .whatWeGetList {
+        grid-template-columns: 1fr;
+    }
+
+    .whatWeGetLine {
+        top: 10%;
+    }
 }

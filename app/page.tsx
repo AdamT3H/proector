@@ -29,7 +29,7 @@ export default function Home() {
       <Video />
       <Feedback />
       <Partnership />
-      <FinalCTA />
+      <FinalCTA />   
       <Footer />
     </main>
   );

@@ -93,7 +93,7 @@ export default function Hero() {
             150+ підприємців, експертів та людей, які хочуть створити більше
           </div>
         </div>
-
+        
         <div className={styles.content_CTA}>
           <div className={styles.CTA}>
             ПРИЄДНАТИСЯ ДО PROECTOR

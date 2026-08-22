@@ -98,81 +98,113 @@ export default function About() {
         </div>
 
         <div className={styles.stepsWrap}>
-
-        <svg
-          className={styles.stepsArrow}
-          viewBox="0 0 1000 300"
-          preserveAspectRatio="none"
-          fill="none"
-        >
-          <defs>
-            <marker
-              id="arrowHead"
-              markerWidth="10"
-              markerHeight="10"
-              refX="6"
-              refY="3"
-              orient="auto"
+          <div className={styles.stepsDesktop}>
+            <svg
+              className={styles.stepsArrow}
+              viewBox="0 0 1000 300"
+              preserveAspectRatio="none"
+              fill="none"
             >
-              <path d="M0,0 L6,3 L0,6 Z" fill="var(--color-orange)" />
-            </marker>
-          </defs>
+              <defs>
+                <marker
+                  id="arrowHead"
+                  markerWidth="10"
+                  markerHeight="10"
+                  refX="6"
+                  refY="3"
+                  orient="auto"
+                >
+                  <path d="M0,0 L6,3 L0,6 Z" fill="var(--color-orange)" />
+                </marker>
+              </defs>
 
-          <path
-            d="M 166 40 C 250 40, 70 160, 210 160"
-            stroke="var(--color-orange)"
-            strokeWidth="2"
-            strokeDasharray="6 8"
-            markerEnd="url(#arrowHead)"
-          />
+              <path
+                d="M 166 40 C 250 40, 70 160, 210 160"
+                stroke="var(--color-orange)"
+                strokeWidth="2"
+                strokeDasharray="6 8"
+                markerEnd="url(#arrowHead)"
+              />
 
-          <path
-            d="M 330 155 C 470 160, 260 40, 380 40"
-            stroke="var(--color-orange)"
-            strokeWidth="2"
-            strokeDasharray="6 8"
-            markerEnd="url(#arrowHead)"
-          />
+              <path
+                d="M 330 155 C 470 160, 260 40, 380 40"
+                stroke="var(--color-orange)"
+                strokeWidth="2"
+                strokeDasharray="6 8"
+                markerEnd="url(#arrowHead)"
+              />
 
-          <path
-            d="M 506 40 C 590 40, 410 160, 550 160"
-            stroke="var(--color-orange)"
-            strokeWidth="2"
-            strokeDasharray="6 8"
-            markerEnd="url(#arrowHead)"
-          />
+              <path
+                d="M 506 40 C 590 40, 410 160, 550 160"
+                stroke="var(--color-orange)"
+                strokeWidth="2"
+                strokeDasharray="6 8"
+                markerEnd="url(#arrowHead)"
+              />
 
-          <path
-            d="M 660 155 C 790 160, 580 40, 690 40"
-            stroke="var(--color-orange)"
-            strokeWidth="2"
-            strokeDasharray="6 8"
-            markerEnd="url(#arrowHead)"
-          />
+              <path
+                d="M 660 155 C 790 160, 580 40, 690 40"
+                stroke="var(--color-orange)"
+                strokeWidth="2"
+                strokeDasharray="6 8"
+                markerEnd="url(#arrowHead)"
+              />
 
-        </svg>
-          
-          <div className={styles.stepsTop}>
-            <div className={styles.step}>
-              побачити
+            </svg>
+            
+            <div className={styles.stepsTop}>
+              <div className={styles.step}>
+                побачити
+              </div>
+
+              <div className={styles.step}>
+                навчитись
+              </div>
+
+              <div className={styles.step}>
+                масштабувати
+              </div>
             </div>
 
-            <div className={styles.step}>
-              навчитись
-            </div>
+            <div className={styles.stepsBottom}>
+              <div className={styles.step}>
+                зрозуміти
+              </div>
 
-            <div className={styles.step}>
-              масштабувати
+              <div className={styles.step}>
+                створити
+              </div>
             </div>
           </div>
 
-          <div className={styles.stepsBottom}>
-            <div className={styles.step}>
-              зрозуміти
+          <div className={styles.stepsMobile}>
+            <svg
+              className={styles.stepsArrowMobile}
+              viewBox="0 0 400 640"
+              preserveAspectRatio="none"
+              fill="none"
+            >
+              <defs>
+                <marker id="arrowHeadMobile" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto">
+                  <path d="M0,0 L6,3 L0,6 Z" fill="var(--color-orange)" />
+                </marker>
+              </defs>
+
+              <path d="M 160 20 C 250 60, 140 140, 230 150" stroke="var(--color-orange)" strokeWidth="2" strokeDasharray="6 8" markerEnd="url(#arrowHeadMobile)" />
+              <path d="M 230 180 C 160 200, 250 290, 180 300" stroke="var(--color-orange)" strokeWidth="2" strokeDasharray="6 8" markerEnd="url(#arrowHeadMobile)" />
+              <path d="M 185 330 C 250 360, 140 460, 230 460" stroke="var(--color-orange)" strokeWidth="2" strokeDasharray="6 8" markerEnd="url(#arrowHeadMobile)" />
+              <path d="M 230 480 C 160 500, 250 620, 160 620" stroke="var(--color-orange)" strokeWidth="2" strokeDasharray="6 8" markerEnd="url(#arrowHeadMobile)" />
+            </svg>
+
+            <div className={styles.stepsLeft}>
+              <div className={styles.step}>побачити</div>
+              <div className={styles.step}>масштабувати</div>
+              <div className={styles.step}>створити</div>
             </div>
 
-            <div className={styles.step}>
-              створити
+            <div className={styles.stepsRight}>
+              <div className={styles.step}>навчитись</div>
+              <div className={styles.step}>зрозуміти</div>
             </div>
           </div>
         </div>
